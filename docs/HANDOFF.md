@@ -49,7 +49,7 @@ sostituirle.
 
 Ognuno di questi è stato sviluppato su un branch (`fix/advisor-prompts-ollama`, `feat/monitoraggio-iniziative-lutech`,
 `feat/sfmc-senza-api`, `feat/collegamento-sfmc`) e poi portato in fast-forward su `claude/upbeat-darwin-tm2n58`.
-`main` è rimasto a `eb5d116` e **non** contiene il lavoro recente.
+Dopo il passaggio di consegne anche `main` è stato portato in fast-forward allo stesso commit: i due branch coincidono.
 
 Le richieste che hanno guidato le ultime versioni:
 - **Monitoraggio** diviso per customer journey e per iniziativa (gruppo di CJ lanciati insieme), più una vista generica per

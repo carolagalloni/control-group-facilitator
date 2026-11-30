@@ -52,7 +52,8 @@ iniziale.
 
 ## Git
 
-- Branch aggiornato: **`claude/upbeat-darwin-tm2n58`** (default del repo). `main` è fermo a un commit vecchio (eb5d116).
+- Branch aggiornato: **`claude/upbeat-darwin-tm2n58`** (default del repo). `main` è allineato allo stesso commit: tienili allineati
+  in fast-forward.
 - Si lavora su un branch `feat/...` o `fix/...` e poi si porta il branch principale avanti in fast-forward.
 - Windows: con percorsi lunghi `git clone` e `npm install` falliscono. Usa `git -c core.longpaths=true clone ...` e un
   percorso corto (es. `C:\dev\`).
